@@ -3,6 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
+    android:paddingTop="20dp"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
@@ -106,8 +107,7 @@
         app:layout_constraintBottom_toBottomOf="@+id/txtComedia"
         app:layout_constraintEnd_toStartOf="@+id/txtComedia"
         app:layout_constraintHorizontal_bias="0.5"
-        app:layout_constraintStart_toStartOf="parent"
-        android:layout_marginLeft="30dp"
+        app:layout_constraintStart_toStartOf="@+id/guidelineEsquerda"
         app:layout_constraintTop_toTopOf="@+id/txtComedia" />
 
     <TextView
@@ -131,8 +131,7 @@
         android:text="Para suspirar"
         android:textColor="@color/black"
         app:layout_constraintBottom_toBottomOf="@+id/txtComedia"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginRight="30dp"
+        app:layout_constraintEnd_toStartOf="@+id/guidelineDireita"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toEndOf="@+id/txtComedia"
         app:layout_constraintTop_toTopOf="@+id/txtComedia" />
@@ -220,8 +219,7 @@
         android:layout_width="85dp"
         android:layout_height="56dp"
         android:layout_marginTop="30dp"
-        app:layout_constraintStart_toStartOf="parent"
-        android:layout_marginLeft="50dp"
+        app:layout_constraintStart_toStartOf="@+id/guidelineEsquerda"
         app:layout_constraintTop_toBottomOf="@+id/txtLancamento"
         app:layout_editor_absoluteX="43dp"
         app:layout_editor_absoluteY="417dp"
@@ -231,11 +229,10 @@
         android:id="@+id/imgFilm3"
         android:layout_width="85dp"
         android:layout_height="56dp"
+        app:layout_constraintEnd_toStartOf="@+id/guidelineDireita"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toEndOf="@+id/imgFilm2"
         app:layout_constraintTop_toTopOf="@+id/imgFilm2"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginRight="35dp"
         app:srcCompat="@drawable/film3" />
 
     <ImageView
@@ -249,5 +246,16 @@
         app:layout_constraintHorizontal_bias="0.5"
         app:srcCompat="@drawable/filme2"
         tools:layout_editor_absoluteY="440dp" />
+
+    <TextView
+        android:id="@+id/textViewNome"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:text="@string/nome"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/guidelineDireita"
+        app:layout_constraintStart_toStartOf="@+id/guidelineEsquerda" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
